@@ -32,7 +32,7 @@ const createBankAccount = (balance = 1000) => {
 };
 
 const account = createBankAccount();
-// console.log(account.balance); // we cant access directly
+// console.log(account.balance); // we cant access directly 
 account.deposit(500);
 account.withdraw(100);
 
