@@ -78,4 +78,4 @@ const getPropertySummary = (property) => {
   };
 };
 const newProperty = getPropertySummary(property);
-console.log("Get Property Summary:", newProperty); // property summary
+console.log("Get Property Summary:", newProperty);
