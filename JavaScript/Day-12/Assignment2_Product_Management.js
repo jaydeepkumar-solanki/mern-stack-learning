@@ -46,4 +46,4 @@ console.log("Product Object:", productObject);
 console.log(typeof productObject);
 
 // Print the name of the second product.
-console.log("Second Product:", products[1].name);
+console.log("Second Product:", productObject[1].name);
