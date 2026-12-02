@@ -67,7 +67,12 @@ const result = properties
   .filter((property) => property.city === "Ahmedabad")
   .filter((property) => property.price < 8000000)
   .map((property) => {
-    return property;
+    const { title, city, price } = property;
+    return {
+      title,
+      city,
+      price,
+    };
   });
 
 console.log("Result", result);
